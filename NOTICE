@@ -1,4 +1,4 @@
-OpentronsAgent
+Opentrons for Biorouter
 Copyright 2026 Baranzini Lab, University of California, San Francisco
 
 Licensed under the Apache License, Version 2.0.
@@ -7,7 +7,35 @@ Built with the Biorouter BRXT adapter kit 1.0.1 (Apache-2.0), whose
 files are vendored under src/opentronsagent/_kit/ and tests/kit_testing/.
 
 Third-party software installed with this extension (not bundled; uv installs it from PyPI):
-- opentrons 10.1.0 and opentrons-shared-data 10.1.0, Apache-2.0, Copyright Opentrons Labworks Inc.
+- opentrons 10.1.0, Apache-2.0, Copyright 2015-2025 Opentrons Labworks, Inc.
+- opentrons-shared-data 10.1.0, Apache-2.0, Copyright Opentrons Labworks Inc.
   https://github.com/Opentrons/opentrons
 opentrons 10.1.0 declares jsonschema<4.18, which conflicts with the MCP SDK; pyproject.toml overrides it to
 jsonschema>=4.20,<5, and the simulation tests run against that version.
+
+Additional software attribution
+
+* fastmcp 4.2.4
+  https://github.com/PrefectHQ/fastmcp
+  Licence: Apache-2.0
+  Credit: Prefect
+
+* httpx 0.28.1
+  https://github.com/encode/httpx
+  Copyright © 2019, Encode OSS Ltd.
+  Licence: BSD-3-Clause
+  Credit: Encode OSS Ltd
+
+* pydantic 2.13.4
+  https://github.com/pydantic/pydantic
+  Copyright (c) 2017 to present Pydantic Services Inc. and individual contributors.
+  Licence: MIT
+  Credit: Pydantic Services Inc. and individual contributors
+
+* MCP Python SDK 2.3.0
+  https://github.com/modelcontextprotocol/python-sdk
+  Copyright (c) 2024 Anthropic, PBC
+  Licence: MIT
+  Credit: Anthropic, PBC
+
+Curated and organized by Wanjun Gu, Baranzini Lab, UCSF.
