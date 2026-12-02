@@ -1,8 +1,12 @@
-# Opentrons for Biorouter
+# Opentrons
+
+A Biorouter extension for Opentrons Flex protocols.
 
 Simulate Opentrons Flex protocols with the opentrons package and look up the labware definitions it ships, plus Opentrons shared data on GitHub. Biorouter asks before each simulation, which runs the protocol's Python. No key needed.
 
-Current version: **0.3.0**
+Current version: **0.3.1**
+
+Releases and source: https://github.com/BaranziniLab/biorouter-opentrons/releases
 
 This release adds typed tools on `opentrons` 10.1.0 (Apache-2.0): `opentrons_simulate` (not read only: it runs the protocol's Python in this process after a static check, with a 60 second and 2 million line limit and its output captured; Biorouter asks before each run), `opentrons_labware_search` and `opentrons_labware_definition`. opentrons 10 simulates Flex protocols only. opentrons declares `jsonschema<4.18`, which the MCP SDK cannot use, so `pyproject.toml` overrides it to `jsonschema>=4.20,<5`; the simulation tests run on that version.
 
